@@ -30,9 +30,14 @@
 
 ### What I learned
 
+Centering a card in the middle of the page with flexbox, instead of pushing it into place with `transform`:
+
 ```css
-.proud-of-this-css {
-  color: transform: translate(100px, 100px);
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
 }
 ```
 
@@ -46,5 +51,5 @@ I would like to focus on boxing and other sizing elements.
 
 ## Author
 
-- Frontend Mentor - [@Fallin4uu](https://www.https://www.frontendmentor.io/profile/Fallin4uu)
+- Frontend Mentor - [@Fallin4uu](https://www.frontendmentor.io/profile/Fallin4uu)
 - Instagram - [@fallin4u_u](https://instagram.com/fallin4u_u?igshid=YmMyMTA2M2Y=)
